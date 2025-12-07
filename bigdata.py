@@ -9,16 +9,11 @@ Original file is located at
 
 import pandas as pd
 import numpy as np
-import matplotlib.pyplot as plt
-import seaborn as sns
 import plotly.graph_objects as go
 import plotly.express as px
 from scipy import stats
 import warnings
 warnings.filterwarnings('ignore')
-
-plt.rcParams['font.family'] = 'DejaVu Sans'
-sns.set_theme(style='whitegrid')
 
 file_path = '인천전기기온.xlsx'
 df = pd.read_excel(file_path)
